@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Beyond Borders VA</title>
+<meta name="claude:search" content="Website for Beyond Borders VA, a virtual assistant consultancy in the Philippines. Businesses can request a trained Filipino virtual assistant, and aspiring VAs can join training programs. Blue and sun-yellow design with two paths: hire a VA or become one.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#F6F8FC;--surface:#FFFFFF;--ink:#13233F;--muted:#4D5B73;--line:#D9E0EC;
+  --blue:#14305E;--blue-ink:#FFFFFF;--sun:#F5B82E;--sun-ink:#13233F;--red:#C8102E;
+  box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0C1527;--surface:#131F38;--ink:#EAF0FB;--muted:#A5B3CC;--line:#243452;
+  --blue:#1B3F78;--blue-ink:#FFFFFF;--sun:#F5B82E;--sun-ink:#13233F;--red:#FF5A70;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0C1527;--surface:#131F38;--ink:#EAF0FB;--muted:#A5B3CC;--line:#243452;--blue:#1B3F78;--blue-ink:#FFFFFF;--red:#FF5A70;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 18px/1.6 "Source Sans 3",system-ui,sans-serif}
+h1,h2,h3{font-family:"Bricolage Grotesque","Segoe UI",sans-serif;line-height:1.1;margin:0;letter-spacing:-.02em}
+h1{font-size:clamp(2.4rem,6vw,4.4rem);font-weight:800}
+h2{font-size:clamp(1.8rem,4vw,2.7rem);font-weight:700}
+h3{font-size:1.3rem;font-weight:700}
+p{margin:0 0 1em;max-width:62ch}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+header{position:sticky;top:0;z-index:10;background:var(--bg);border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top,0px)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0}
+.logo{font-family:"Bricolage Grotesque",sans-serif;font-weight:800;font-size:1.2rem;text-decoration:none;display:flex;align-items:center;gap:10px}
+.logo i{width:22px;height:22px;border-radius:50%;background:var(--sun);box-shadow:inset -6px -4px 0 var(--blue)}
+nav a{margin-left:20px;text-decoration:none;font-weight:600;font-size:.95rem;color:var(--muted)}
+nav a:hover{color:var(--ink)}
+.btn{display:inline-block;padding:13px 22px;border-radius:8px;font-weight:600;text-decoration:none;border:2px solid transparent;cursor:pointer;font:600 1rem "Source Sans 3",sans-serif}
+.btn-sun{background:var(--sun);color:var(--sun-ink)}
+.btn-blue{background:var(--blue);color:var(--blue-ink)}
+.btn-line{border-color:currentColor}
+.hero{padding:64px 0 28px}
+.hero p.lead{font-size:1.25rem;color:var(--muted);margin-top:20px}
+.doors{display:grid;grid-template-columns:1fr 1fr;margin-top:40px;border-radius:14px;overflow:hidden}
+.door{padding:36px 30px 40px;display:flex;flex-direction:column;gap:14px;align-items:flex-start}
+.door p{margin:0}
+.door.hire{background:var(--blue);color:var(--blue-ink)}
+.door.learn{background:var(--sun);color:var(--sun-ink)}
+section{padding:68px 0}
+.sub{color:var(--muted);margin-top:12px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:48px;margin-top:34px}
+.list{list-style:none;padding:0;margin:18px 0 0}
+.list li{padding:12px 0;border-top:1px solid var(--line)}
+.list b{font-weight:600}
+.steps{counter-reset:s;list-style:none;padding:0;margin:34px 0 0;display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.steps li{counter-increment:s;border-top:4px solid var(--sun);padding-top:14px}
+.steps li::before{content:"Step " counter(s);display:block;font-weight:600;color:var(--muted);font-size:.9rem}
+.steps h3{margin:4px 0 6px;font-size:1.1rem}
+.steps p{font-size:.98rem;color:var(--muted);margin:0}
+.band{background:var(--surface);border-block:1px solid var(--line)}
+.mods{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:30px;border:1px solid var(--line);background:var(--bg)}
+.mods div{padding:22px;border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
+.mods h3{font-size:1.1rem;margin-bottom:6px}
+.mods p{font-size:.98rem;color:var(--muted);margin:0}
+form{display:grid;gap:14px;margin-top:26px;max-width:560px}
+label{display:grid;gap:6px;font-weight:600;font-size:.95rem}
+input,select,textarea{font:400 1rem "Source Sans 3",sans-serif;padding:12px;border:1px solid var(--line);border-radius:8px;background:var(--surface);color:var(--ink);width:100%}
+textarea{min-height:110px}
+footer{padding:34px 0;border-top:1px solid var(--line);color:var(--muted);font-size:.95rem}
+@media (max-width:780px){
+  .doors,.two,.mods{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr 1fr}
+  nav a.hide{display:none}
+  .mods div{border-right:0}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+  <a class="logo" href="#top"><i></i>Beyond Borders VA</a>
+  <nav><a class="hide" href="#hire">Hire a VA</a><a class="hide" href="#train">Training</a><a href="#contact">Contact</a></nav>
+</div></header>
+
+<main id="top">
+<div class="wrap hero">
+  <h1>Great virtual assistants. Beyond borders.</h1>
+  <p class="lead">We connect businesses with trained Filipino virtual assistants, and we train Filipinos to become the VAs businesses want to hire.</p>
+  <div class="doors">
+    <div class="door hire">
+      <h2>I need a VA</h2>
+      <p>Tell us what you need done. We match you with a trained Filipino assistant for your business.</p>
+      <a class="btn btn-sun" href="#contact" data-need="Hire a VA">Request a VA</a>
+    </div>
+    <div class="door learn">
+      <h2>I want to become a VA</h2>
+      <p>Learn the skills, tools and client habits you need to work with international clients.</p>
+      <a class="btn btn-blue" href="#contact" data-need="VA training">Join the training</a>
+    </div>
+  </div>
+</div>
+
+<section id="hire">
+  <div class="wrap">
+    <h2>Hire a Filipino VA for your business</h2>
+    <p class="sub">Hand off the tasks that eat your week, so you can focus on the work only you can do.</p>
+    <div class="two">
+      <div>
+        <h3>What a VA can take on</h3>
+        <ul class="list">
+          <li><b>Admin support:</b> email, calendar, data entry and document prep</li>
+          <li><b>Customer support:</b> inbox, chat and order follow-ups</li>
+          <li><b>Social media:</b> scheduling, community replies and basic graphics</li>
+          <li><b>Bookkeeping and research:</b> invoices, expense tracking and lead lists</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Why businesses work with us</h3>
+        <ul class="list">
+          <li><b>Trained before they start.</b> Our VAs learn the tools and communication habits clients expect.</li>
+          <li><b>Matched to your needs.</b> We look at your tasks, tools and schedule first.</li>
+          <li><b>Strong English and a service mindset.</b> Clear updates, reliable follow-through.</li>
+          <li><b>One point of contact.</b> You can reach us if anything needs adjusting.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <h2>How hiring works</h2>
+    <ol class="steps">
+      <li><h3>Tell us your needs</h3><p>Share your tasks, tools and the hours you want covered.</p></li>
+      <li><h3>We match you</h3><p>We shortlist VAs whose skills fit your work.</p></li>
+      <li><h3>Meet and decide</h3><p>Talk to the VA before you commit.</p></li>
+      <li><h3>Start working</h3><p>Your VA onboards and we check in along the way.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section id="train">
+  <div class="wrap">
+    <h2>Train to become a VA</h2>
+    <p class="sub">A practical program for people who want to build a remote career serving international clients.</p>
+    <div class="mods">
+      <div><h3>VA foundations</h3><p>What VAs do, the services you can offer, and how to choose a niche.</p></div>
+      <div><h3>Tools of the trade</h3><p>Google Workspace, Slack, Trello, Asana, Canva and other common client tools.</p></div>
+      <div><h3>Client communication</h3><p>Written English, status updates, time zones and professional etiquette.</p></div>
+      <div><h3>Finding clients</h3><p>Profiles, portfolios, proposals and interviews that win work.</p></div>
+      <div><h3>Running your VA business</h3><p>Rates, contracts, invoicing and getting paid from abroad.</p></div>
+      <div><h3>Placement support</h3><p>Top graduates may be considered for client requests we receive.</p></div>
+    </div>
+    <p style="margin-top:26px"><a class="btn btn-blue" href="#contact" data-need="VA training">Ask about the next batch</a></p>
+  </div>
+</section>
+
+<section id="contact" class="band">
+  <div class="wrap">
+    <h2>Talk to us</h2>
+    <p class="sub">Send your details and we will reply by email.</p>
+    <form id="f">
+      <label>Your name<input name="name" required autocomplete="name"></label>
+      <label>Email<input name="email" type="email" required autocomplete="email"></label>
+      <label>I want to<select name="need" id="need"><option>Hire a VA</option><option>VA training</option><option>Something else</option></select></label>
+      <label>Message<textarea name="msg" placeholder="Tell us about your business or your goals"></textarea></label>
+      <button class="btn btn-blue" type="submit">Send message</button>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap">© 2026 Beyond Borders VA. Based in the Philippines, serving clients worldwide.</div></footer>
+
+<script>
+var EMAIL="hello@beyondbordersva.com";
+document.querySelectorAll("[data-need]").forEach(function(a){
+  a.addEventListener("click",function(){document.getElementById("need").value=a.dataset.need;});
+});
+document.getElementById("f").addEventListener("submit",function(e){
+  e.preventDefault();
+  var d=new FormData(e.target);
+  var body="Name: "+d.get("name")+"\nEmail: "+d.get("email")+"\n\n"+d.get("msg");
+  location.href="mailto:"+EMAIL+"?subject="+encodeURIComponent("Beyond Borders VA: "+d.get("need"))+"&body="+encodeURIComponent(body);
+});
+</script>
+</body>
+</html>
